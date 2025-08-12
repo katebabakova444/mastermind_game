@@ -74,7 +74,7 @@ git clone https://github.com/katebabakova444/mastermind_game.git
 ```bash
 pip install requests
 ```
-3.Run the game:
+3. Run the game:
 ```bash
 python main.py
 ```
